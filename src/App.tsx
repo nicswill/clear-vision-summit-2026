@@ -287,7 +287,7 @@ const HomePage: React.FC = () => {
                 onClick={handleRegisterClick}
                 className="mt-4 block w-full rounded-full bg-gold-400 px-4 py-3 font-bold text-navy-900"
               >
-                Reserve My Place — $249 Early Bird
+                View Ticket Options
               </button>
             </div>
           </div>
@@ -380,7 +380,7 @@ const HomePage: React.FC = () => {
                     onClick={handleRegisterClick}
                     className="inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-8 py-4 font-bold text-navy-900 shadow-xl transition hover:-translate-y-0.5 hover:bg-gold-300"
                   >
-                    Reserve My Place — $249 Early Bird
+                    View Ticket Options
                     <ArrowRight size={19} />
                   </button>
 
@@ -393,9 +393,11 @@ const HomePage: React.FC = () => {
                 </div>
 
                 <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-sand-100/65">
-                  <span>Early Bird $249</span>
-                  <span>Regular Registration $299</span>
-                  <span>Limited-time rate</span>
+                  <span>Two-Day Early Bird $249</span>
+                  <span>Two-Day Regular $299</span>
+                  <a href="#registration" className="underline underline-offset-4 hover:text-white">
+                    Day Passes $125
+                  </a>
                 </div>
               </Reveal>
             </div>
@@ -1436,7 +1438,7 @@ const HomePage: React.FC = () => {
       </section>
 
       {/* ==================== REGISTRATION MOMENT ==================== */}
-      <section className="bg-navy-900 py-20 md:py-24">
+      <section id="registration" className="scroll-mt-24 bg-navy-900 py-20 md:py-24">
         <div className="mx-auto max-w-5xl px-6 text-center lg:px-8">
           <Reveal>
             <p className="text-sm uppercase tracking-[0.25em] text-turquoise-200">
@@ -1448,17 +1450,14 @@ const HomePage: React.FC = () => {
             </h2>
 
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-sand-100/75">
-              Your registration includes the complete two-day Clear Vision
-              experience — immersive leadership and wellness sessions, guided
-              creative experiences, movement and breathwork, restorative spaces,
-              wellness resources, meaningful connection with other leaders, and
-              practical tools you can continue using after the Summit.
+              Join us for the full two-day Summit or choose a $125 pass for the
+              day that works for you. Each day pass is for one person on one date.
             </p>
 
-            <div className="mx-auto mt-10 grid max-w-2xl gap-4 sm:grid-cols-2">
+            <div className="mx-auto mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               <div className="rounded-2xl border border-gold-300/35 bg-white/5 p-6">
                 <p className="text-sm uppercase tracking-[0.18em] text-gold-300">
-                  Early Bird
+                  Two-Day Early Bird
                 </p>
 
                 <p className="mt-2 font-serif text-5xl text-white">$249</p>
@@ -1470,7 +1469,7 @@ const HomePage: React.FC = () => {
 
               <div className="rounded-2xl border border-white/15 bg-white/5 p-6">
                 <p className="text-sm uppercase tracking-[0.18em] text-turquoise-200">
-                  Regular Registration
+                  Two-Day Regular
                 </p>
 
                 <p className="mt-2 font-serif text-5xl text-white">$299</p>
@@ -1479,17 +1478,41 @@ const HomePage: React.FC = () => {
                   Begins after Early Bird registration ends
                 </p>
               </div>
+
+              <div className="rounded-2xl border border-white/15 bg-white/5 p-6">
+                <p className="text-sm uppercase tracking-[0.18em] text-turquoise-200">
+                  Friday Day Pass
+                </p>
+                <p className="mt-2 font-serif text-5xl text-white">$125</p>
+                <p className="mt-2 text-sm text-sand-100/65">
+                  January 29 · Soulful Night with live music, spoken word, and hot food stations.
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-white/15 bg-white/5 p-6">
+                <p className="text-sm uppercase tracking-[0.18em] text-turquoise-200">
+                  Saturday Day Pass
+                </p>
+                <p className="mt-2 font-serif text-5xl text-white">$125</p>
+                <p className="mt-2 text-sm text-sand-100/65">
+                  January 30 · Summit sessions, hot breakfast, and catered lunch.
+                </p>
+              </div>
             </div>
+
+            <p className="mx-auto mt-5 max-w-2xl text-sm text-sand-100/75">
+              Choose Friday or Saturday when you register. The wellness box and conference T-shirt are included with two-day registration only.
+            </p>
 
             <div className="mx-auto mt-12 max-w-4xl text-left">
               <h3 className="text-center font-serif text-3xl leading-tight text-white md:text-4xl">
-                What’s Included in Your Summit Registration
+                What’s Included in Two-Day Registration
               </h3>
               <p className="mx-auto mt-5 max-w-3xl text-center text-lg leading-8 text-sand-100/85">
-                Your Clear Vision Leadership Wellness Summit registration is more than a seat at a conference. It’s an invitation to pause, feel seen, and discover practical ways to restore your capacity for life and leadership.
+                The full two-day Clear Vision Leadership Wellness Summit is more than a seat at a conference. It’s an invitation to pause, feel seen, and discover practical ways to restore your capacity for life and leadership.
               </p>
               <p className="mt-10 text-center text-sm font-semibold uppercase tracking-[0.18em] text-gold-300">
-                Your experience includes:
+                Your two-day experience includes:
               </p>
               <div className="mt-5 grid gap-4 md:grid-cols-2">
                 {[
@@ -1517,7 +1540,7 @@ const HomePage: React.FC = () => {
               onClick={handleRegisterClick}
               className="mt-12 inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-9 py-4 text-base font-bold text-navy-900 shadow-xl transition hover:-translate-y-0.5 hover:bg-gold-300"
             >
-              Reserve My Place — $249 Early Bird
+              Choose My Ticket
               <ArrowRight size={20} />
             </button>
 
@@ -1700,7 +1723,7 @@ const HomePage: React.FC = () => {
                 onClick={handleRegisterClick}
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-9 py-4 font-bold text-navy-900 shadow-xl transition hover:-translate-y-0.5 hover:bg-gold-300"
               >
-                Reserve My Place — $249 Early Bird
+                View Ticket Options
                 <ArrowRight size={20} />
               </button>
 
