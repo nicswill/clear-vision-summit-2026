@@ -946,9 +946,9 @@ const HomePage: React.FC = () => {
                 <div className="md:border-l md:border-sand-300 md:pl-12">
                   <p className="mb-5 text-base leading-relaxed text-gray-700 md:text-xl">
                     You arrive and are welcomed by name. The pace begins to slow
-                    as you enter the Clear Vision Concierge Experience, receive
-                    your Wellness Reset Box, and settle into spaces designed for
-                    hydration, reflection, connection, and ease.
+                    as you enter the Clear Vision Concierge Experience and settle
+                    into spaces designed for hydration, reflection, connection,
+                    and ease.
                   </p>
 
                   <div className="flex flex-wrap gap-2">
@@ -959,7 +959,7 @@ const HomePage: React.FC = () => {
                       },
                       {
                         icon: Gift,
-                        label: "Wellness Reset Box",
+                        label: "Wellness Reset Box (Two-Day Pass)",
                       },
                       {
                         icon: Droplets,
