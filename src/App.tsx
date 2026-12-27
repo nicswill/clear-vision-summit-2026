@@ -311,7 +311,7 @@ const HomePage: React.FC = () => {
               <Reveal>
                 <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-gold-300/40 bg-gold-300/10 px-4 py-2 text-sm font-semibold text-gold-300">
                   <Sparkles size={16} />
-                  Registration is now open
+                  Introducing a New Rhythm of Leadership
                 </div>
 
                 <p className="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-turquoise-200">
@@ -319,11 +319,9 @@ const HomePage: React.FC = () => {
                 </p>
 
                 <h1 className="max-w-5xl font-serif text-[clamp(2.65rem,5.4vw,4.65rem)] leading-[0.98] text-white">
-                  <span className="block lg:whitespace-nowrap">
-                    The Leaders Who Carry Everyone Else
-                  </span>
-                  <span className="mt-2 block text-turquoise-100 lg:whitespace-nowrap">
-                    Need Space to Breathe, Too.
+                  <span className="block">The Intentional</span>
+                  <span className="mt-2 block text-turquoise-100">
+                    Interruption.
                   </span>
                 </h1>
 
@@ -332,14 +330,14 @@ const HomePage: React.FC = () => {
                 </p>
 
                 <p className="mt-6 font-serif text-xl text-sand-100 sm:text-2xl">
-                  A Leadership &amp; Wellness Experience
+                  Interrupt the Automatic. Begin Intentional Movement.
                 </p>
 
                 <p className="mt-7 max-w-2xl text-base leading-8 text-sand-100/80 sm:text-lg">
-                  Two days designed to help leaders step away from the demands
-                  of responsibility, reconnect with themselves, experience
-                  practical wellness tools, and return to life and leadership
-                  with greater clarity.
+                  A new year doesn’t automatically create a new rhythm.
+                  Intentional movement does. Step out of the demands of
+                  leadership, reconnect with yourself, and discover a healthier,
+                  more intentional way to live, lead, and be well.
                 </p>
 
                 <div className="mt-5 max-w-2xl rounded-2xl border border-turquoise-200/20 bg-navy-900/30 px-5 py-4 backdrop-blur-sm">
@@ -380,7 +378,7 @@ const HomePage: React.FC = () => {
                     onClick={handleRegisterClick}
                     className="inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-8 py-4 font-bold text-navy-900 shadow-xl transition hover:-translate-y-0.5 hover:bg-gold-300"
                   >
-                    View Ticket Options
+                    Reserve Your Experience
                     <ArrowRight size={19} />
                   </button>
 
@@ -393,11 +391,10 @@ const HomePage: React.FC = () => {
                 </div>
 
                 <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-sand-100/65">
-                  <span>Two-Day Early Bird $249</span>
-                  <span>Two-Day Regular $299</span>
-                  <a href="#registration" className="underline underline-offset-4 hover:text-white">
-                    Day Passes $125
+                  <a href="#registration" className="font-semibold text-gold-300 underline underline-offset-4 hover:text-white">
+                    Day passes from $125
                   </a>
+                  <span>Full two-day experience from $249</span>
                 </div>
               </Reveal>
             </div>
@@ -410,16 +407,16 @@ const HomePage: React.FC = () => {
         <div className="mx-auto max-w-3xl px-6 text-center lg:px-8">
           <Reveal>
             <p className="font-serif text-xl italic leading-relaxed text-turquoise-100 sm:text-2xl md:text-3xl">
-              You don't need another conference.
+              This isn’t just another leadership conference.
               <br />
-              You need space to breathe.
+              It’s the interruption leaders need to begin 2027 differently.
             </p>
 
             <p className="mx-auto mt-8 max-w-2xl text-base leading-relaxed text-sand-100/75 md:text-lg">
-              Every day you solve problems, lead teams, serve families, support
-              communities, and show up for others. This is your invitation to
-              pause, realign, and reconnect with the person beneath the
-              responsibility.
+              Every day you solve problems, lead teams, serve families, and show
+              up for others. Give yourself permission to pause, realign, and
+              reconnect with the person beneath the responsibility. Discover a
+              rhythm that makes room for your own whole health.
             </p>
 
             <button
@@ -1446,12 +1443,13 @@ const HomePage: React.FC = () => {
             </p>
 
             <h2 className="mx-auto mt-5 max-w-3xl font-serif text-[clamp(2.2rem,5vw,4rem)] leading-tight text-white">
-              Give yourself permission to be in the room.
+              Your new rhythm begins here.
             </h2>
 
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-sand-100/75">
-              Join us for the full two-day Summit or choose a $125 pass for the
-              day that works for you. Each day pass is for one person on one date.
+              Choose your point of entry into a new rhythm of leadership. Join
+              us for the full two-day experience, or reserve a $125 day pass for
+              Friday or Saturday. Each day pass is for one person on one date.
             </p>
 
             <div className="mx-auto mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
