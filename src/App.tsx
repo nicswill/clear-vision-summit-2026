@@ -306,7 +306,7 @@ const HomePage: React.FC = () => {
           <div className="absolute inset-0 bg-gradient-to-r from-navy-900/95 via-navy-900/78 to-navy-900/25" />
           <div className="absolute inset-0 bg-gradient-to-t from-navy-900/85 via-transparent to-transparent" />
 
-          <div className="relative mx-auto flex min-h-[78vh] max-w-7xl items-center px-6 pb-16 pt-20 sm:pt-24 lg:px-8 lg:pb-20 lg:pt-24">
+          <div className="relative mx-auto flex min-h-[78vh] max-w-7xl items-center px-6 pb-12 pt-12 sm:pt-14 lg:px-8 lg:pb-16 lg:pt-14">
             <div className="max-w-3xl">
               <Reveal>
                 <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-gold-300/40 bg-gold-300/10 px-4 py-2 text-sm font-semibold text-gold-300">
@@ -340,21 +340,6 @@ const HomePage: React.FC = () => {
                   more intentional way to live, lead, and be well.
                 </p>
 
-                <div className="mt-5 max-w-2xl rounded-2xl border border-turquoise-200/20 bg-navy-900/30 px-5 py-4 backdrop-blur-sm">
-                  <p className="text-sm leading-6 text-turquoise-50/90 sm:text-base">
-                    Featuring a dedicated Military Pavilion for service members,
-                    veterans, military spouses, families, and the organizations
-                    that support them.
-                  </p>
-                  <button
-                    onClick={() => scrollToSection("military")}
-                    className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-gold-300 transition hover:text-gold-200"
-                  >
-                    Explore the Military Pavilion
-                    <ArrowRight size={16} />
-                  </button>
-                </div>
-
                 <div className="mt-8 flex flex-col gap-4 text-sand-100 sm:flex-row sm:flex-wrap sm:items-center">
                   <div className="flex items-center gap-2">
                     <CalendarDays className="text-gold-300" size={21} />
@@ -373,7 +358,7 @@ const HomePage: React.FC = () => {
 
                 <p className="mt-3 text-sm text-sand-100/70">{EVENT.venue}</p>
 
-                <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+                <div className="mt-7 flex flex-col gap-4 sm:flex-row">
                   <button
                     onClick={handleRegisterClick}
                     className="inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-8 py-4 font-bold text-navy-900 shadow-xl transition hover:-translate-y-0.5 hover:bg-gold-300"
@@ -392,10 +377,26 @@ const HomePage: React.FC = () => {
 
                 <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-sand-100/65">
                   <a href="#registration" className="font-semibold text-gold-300 underline underline-offset-4 hover:text-white">
-                    Day passes from $125
+                    Day passes $125
                   </a>
                   <span>Full two-day experience from $249</span>
                 </div>
+
+                <div className="mt-5 max-w-2xl rounded-2xl border border-turquoise-200/20 bg-navy-900/30 px-5 py-4 backdrop-blur-sm">
+                  <p className="text-sm leading-6 text-turquoise-50/90 sm:text-base">
+                    Featuring a dedicated Military Pavilion for service members,
+                    veterans, military spouses, families, and the organizations
+                    that support them.
+                  </p>
+                  <button
+                    onClick={() => scrollToSection("military")}
+                    className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-gold-300 transition hover:text-gold-200"
+                  >
+                    Explore the Military Pavilion
+                    <ArrowRight size={16} />
+                  </button>
+                </div>
+
               </Reveal>
             </div>
           </div>
