@@ -363,7 +363,7 @@ const HomePage: React.FC = () => {
                     onClick={handleRegisterClick}
                     className="inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-8 py-4 font-bold text-navy-900 shadow-xl transition hover:-translate-y-0.5 hover:bg-gold-300"
                   >
-                    Reserve Your Experience
+                    Reserve Your $125 All-Access Pass
                     <ArrowRight size={19} />
                   </button>
 
@@ -377,9 +377,9 @@ const HomePage: React.FC = () => {
 
                 <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-sand-100/65">
                   <a href="#registration" className="font-semibold text-gold-300 underline underline-offset-4 hover:text-white">
-                    Day passes $125
+                    $125 · Both days, all programming
                   </a>
-                  <span>Full two-day experience from $249</span>
+                  <span>Premium experience with gifts from $249</span>
                 </div>
 
                 <div className="mt-5 max-w-2xl rounded-2xl border border-turquoise-200/20 bg-navy-900/30 px-5 py-4 backdrop-blur-sm">
@@ -957,7 +957,7 @@ const HomePage: React.FC = () => {
                       },
                       {
                         icon: Gift,
-                        label: "Wellness Reset Box (Two-Day Pass)",
+                        label: "Wellness Reset Box (Premium Pass)",
                       },
                       {
                         icon: Droplets,
@@ -1448,75 +1448,61 @@ const HomePage: React.FC = () => {
             </h2>
 
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-sand-100/75">
-              Choose your point of entry into a new rhythm of leadership. Join
-              us for the full two-day experience, or reserve a $125 day pass for
-              Friday or Saturday. Each day pass is for one person on one date.
+              We want more leaders to experience a new rhythm of living, leading, and being well.
+              That’s why we’re expanding access with the Intentional Interruption All-Access Invitation.
             </p>
 
-            <div className="mx-auto mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              <div className="rounded-2xl border border-gold-300/35 bg-white/5 p-6">
-                <p className="text-sm uppercase tracking-[0.18em] text-gold-300">
-                  Two-Day Early Bird
+            <div className="mx-auto mt-10 grid max-w-4xl items-stretch gap-5 md:grid-cols-2">
+              <div className="flex flex-col rounded-3xl border-2 border-gold-300/80 bg-white/10 p-8 text-left shadow-xl">
+                <p className="text-sm font-bold uppercase tracking-[0.18em] text-gold-300">
+                  All-Access Invitation
                 </p>
-
-                <p className="mt-2 font-serif text-5xl text-white">$249</p>
-
-                <p className="mt-2 text-sm text-sand-100/65">
-                  Your two-day investment in the person behind the leadership.
+                <p className="mt-3 font-serif text-6xl text-white">$125<span className="ml-2 font-sans text-sm text-sand-100/70">per person</span></p>
+                <p className="mt-4 font-semibold text-turquoise-100">Friday + Saturday · January 29–30</p>
+                <p className="mt-3 leading-7 text-sand-100/85">
+                  Both days of Summit programming, including Soulful Night, meals,
+                  sessions, wellness modalities, and interactive reset experiences.
                 </p>
+                <p className="mt-4 text-sm leading-6 text-sand-100/70">
+                  The wellness reset box, conference T-shirt, and premium wellness gifts are not included.
+                </p>
+                <button onClick={handleRegisterClick}
+                  className="mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-6 py-4 font-bold text-navy-900 hover:bg-gold-300">
+                  Reserve My All-Access Pass <ArrowRight size={18} />
+                </button>
               </div>
-
-              <div className="rounded-2xl border border-white/15 bg-white/5 p-6">
-                <p className="text-sm uppercase tracking-[0.18em] text-turquoise-200">
-                  Two-Day Regular
+              <div className="flex flex-col rounded-3xl border border-turquoise-200/30 bg-white/5 p-8 text-left">
+                <p className="text-sm font-bold uppercase tracking-[0.18em] text-turquoise-200">
+                  Premium Summit Experience
                 </p>
-
-                <p className="mt-2 font-serif text-5xl text-white">$299</p>
-
-                <p className="mt-2 text-sm text-sand-100/65">
-                  Begins after Early Bird registration ends
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-white/15 bg-white/5 p-6">
-                <p className="text-sm uppercase tracking-[0.18em] text-turquoise-200">
-                  Friday Day Pass
-                </p>
-                <p className="mt-2 font-serif text-5xl text-white">$125</p>
-                <p className="mt-2 text-sm text-sand-100/65">
-                  January 29 · Soulful Night with live music, spoken word, and hot food stations.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-white/15 bg-white/5 p-6">
-                <p className="text-sm uppercase tracking-[0.18em] text-turquoise-200">
-                  Saturday Day Pass
-                </p>
-                <p className="mt-2 font-serif text-5xl text-white">$125</p>
-                <p className="mt-2 text-sm text-sand-100/65">
-                  January 30 · Summit sessions, hot breakfast, and catered lunch.
-                </p>
+                <p className="mt-3 font-serif text-5xl text-white">$249<span className="ml-2 font-sans text-sm text-sand-100/70">early bird</span></p>
+                <p className="mt-2 text-sm text-sand-100/65">$299 regular after Early Bird registration ends</p>
+                <p className="mt-4 font-semibold text-turquoise-100">Everything in All-Access, plus:</p>
+                <ul className="mt-3 space-y-2 text-sand-100/85">
+                  <li>• Clear Vision wellness reset box</li>
+                  <li>• Conference T-shirt</li>
+                  <li>• Premium wellness gifts, including custom oil and signature tea</li>
+                </ul>
+                <button onClick={handleRegisterClick}
+                  className="mt-7 inline-flex items-center justify-center gap-2 rounded-full border border-turquoise-200/70 px-6 py-4 font-semibold text-white hover:bg-white/10">
+                  Choose Premium <ArrowRight size={18} />
+                </button>
               </div>
             </div>
 
-            <p className="mx-auto mt-5 max-w-2xl text-sm text-sand-100/75">
-              Choose Friday or Saturday when you register. The wellness box and conference T-shirt are included with two-day registration only.
-            </p>
-
             <div className="mx-auto mt-12 max-w-4xl text-left">
               <h3 className="text-center font-serif text-3xl leading-tight text-white md:text-4xl">
-                What’s Included in Two-Day Registration
+                What’s Included in Your All-Access Invitation
               </h3>
               <p className="mx-auto mt-5 max-w-3xl text-center text-lg leading-8 text-sand-100/85">
                 The full two-day Clear Vision Leadership Wellness Summit is more than a seat at a conference. It’s an invitation to pause, feel seen, and discover practical ways to restore your capacity for life and leadership.
               </p>
               <p className="mt-10 text-center text-sm font-semibold uppercase tracking-[0.18em] text-gold-300">
-                Your two-day experience includes:
+                Your $125 two-day experience includes:
               </p>
               <div className="mt-5 grid gap-4 md:grid-cols-2">
                 {[
                   "Soulful Night with live music, spoken word, and hot food stations",
-                  "A Clear Vision wellness box, conference T-shirt, and wellness goodies, including a custom oil and signature tea",
                   "Hot breakfast and a catered lunch",
                   "Access to Summit sessions and wellness modalities",
                   "Interactive experiences designed to help you move, breathe, reflect, and create your own path to clarity",
@@ -1539,7 +1525,7 @@ const HomePage: React.FC = () => {
               onClick={handleRegisterClick}
               className="mt-12 inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-9 py-4 text-base font-bold text-navy-900 shadow-xl transition hover:-translate-y-0.5 hover:bg-gold-300"
             >
-              Choose My Ticket
+              Reserve Your $125 All-Access Pass
               <ArrowRight size={20} />
             </button>
 
