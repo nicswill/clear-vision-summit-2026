@@ -114,7 +114,7 @@ const HomePage: React.FC = () => {
   const heroDateRange = `${EVENT.dateRange} · ${EVENT.city}`;
 
   const handleRegisterClick = () => {
-    window.location.href = REGISTRATION_URL;
+    scrollToSection("registration");
   };
 
   const handlePartnerEmail = () => {
@@ -256,7 +256,7 @@ const HomePage: React.FC = () => {
                 onClick={handleRegisterClick}
                 className="rounded-full bg-gold-400 px-5 py-2.5 text-sm font-bold text-navy-900 shadow-md transition hover:bg-gold-300"
               >
-                Register Now
+                Choose Registration
               </button>
             </div>
 
@@ -289,7 +289,7 @@ const HomePage: React.FC = () => {
                 onClick={handleRegisterClick}
                 className="mt-4 block w-full rounded-full bg-gold-400 px-4 py-3 font-bold text-navy-900"
               >
-                View Ticket Options
+                Choose Registration
               </button>
             </div>
           </div>
@@ -362,26 +362,24 @@ const HomePage: React.FC = () => {
 
                 <div className="mt-7 flex flex-col gap-4 sm:flex-row">
                   <button
-                    onClick={handleRegisterClick}
+                    onClick={() => { window.location.href = REGISTRATION_URL; }}
                     className="inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-8 py-4 font-bold text-navy-900 shadow-xl transition hover:-translate-y-0.5 hover:bg-gold-300"
                   >
-                    Reserve Your $125 All-Access Pass
+                    Register for Both Days · $125
                     <ArrowRight size={19} />
                   </button>
 
-                  <button
-                    onClick={() => scrollToSection("speakers")}
-                    className="rounded-full border-2 border-turquoise-200/70 px-8 py-4 font-semibold text-white transition hover:bg-turquoise-200/10"
-                  >
-                    Meet the Speakers
-                  </button>
+                  <a href={MILITARY_REGISTRATION_URL}
+                    className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-turquoise-200/70 px-8 py-4 text-center font-semibold text-white transition hover:bg-turquoise-200/10">
+                    Military &amp; Family Special Registration <ArrowRight size={17} aria-hidden="true" />
+                  </a>
                 </div>
 
                 <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-sand-100/65">
                   <a href="#registration" className="font-semibold text-gold-300 underline underline-offset-4 hover:text-white">
                     $125 · Both days, all programming
                   </a>
-                  <span>Premium experience with gifts from $249</span>
+                  <span>General registration · per person</span>
                 </div>
 
                 <div className="mt-5 flex flex-wrap gap-3">
@@ -408,10 +406,7 @@ const HomePage: React.FC = () => {
                     Explore the Military Pavilion
                     <ArrowRight size={16} />
                   </button>
-                  <a href={MILITARY_REGISTRATION_URL}
-                    className="mt-3 flex min-h-[44px] w-fit items-center gap-2 rounded-full bg-turquoise-100 px-5 py-2.5 text-sm font-bold text-navy-900 transition hover:bg-white">
-                    Military &amp; Family Special Registration <ArrowRight size={16} aria-hidden="true" />
-                  </a>
+                  
                 </div>
 
               </Reveal>
@@ -974,7 +969,7 @@ const HomePage: React.FC = () => {
                       },
                       {
                         icon: Gift,
-                        label: "Wellness Reset Box (Premium Pass)",
+                        label: "Wellness Reset Box (eligible registrants)",
                       },
                       {
                         icon: Droplets,
@@ -1465,14 +1460,13 @@ const HomePage: React.FC = () => {
             </h2>
 
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-sand-100/75">
-              We want more leaders to experience a new rhythm of living, leading, and being well.
-              That’s why we’re expanding access with the Intentional Interruption All-Access Invitation.
+              Choose your registration below. Both options cover Friday and Saturday, January 29–30. Hotel rooms are booked separately.
             </p>
 
             <div className="mx-auto mt-10 grid max-w-4xl items-stretch gap-5 md:grid-cols-2">
               <div className="flex flex-col rounded-3xl border-2 border-gold-300/80 bg-white/10 p-8 text-left shadow-xl">
                 <p className="text-sm font-bold uppercase tracking-[0.18em] text-gold-300">
-                  All-Access Invitation
+                  General Registration · Two-Day Pass
                 </p>
                 <p className="mt-3 font-serif text-6xl text-white">$125<span className="ml-2 font-sans text-sm text-sand-100/70">per person</span></p>
                 <p className="mt-4 font-semibold text-turquoise-100">Friday + Saturday · January 29–30</p>
@@ -1483,57 +1477,36 @@ const HomePage: React.FC = () => {
                 <p className="mt-4 text-sm leading-6 text-sand-100/70">
                   The wellness reset box, conference T-shirt, and premium wellness gifts are not included.
                 </p>
-                <button onClick={handleRegisterClick}
+                <button onClick={() => { window.location.href = REGISTRATION_URL; }}
                   className="mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-6 py-4 font-bold text-navy-900 hover:bg-gold-300">
-                  Reserve My All-Access Pass <ArrowRight size={18} />
+                  Register for Both Days · $125 <ArrowRight size={18} />
                 </button>
                 <p className="mt-3 text-xs leading-5 text-sand-100/70">
-                  On the registration form, select Two-Day Summit Pass (Jan. 29–30).
+                  The $125 pass is already selected on the registration form. Choose the number of tickets you need.
                 </p>
               </div>
-              <div className="flex flex-col rounded-3xl border border-turquoise-200/30 bg-white/5 p-8 text-left">
-                <p className="text-sm font-bold uppercase tracking-[0.18em] text-turquoise-200">
-                  Premium Summit Experience
-                </p>
-                <p className="mt-3 font-serif text-5xl text-white">$249<span className="ml-2 font-sans text-sm text-sand-100/70">early bird</span></p>
-                <p className="mt-2 text-sm text-sand-100/65">$299 regular after Early Bird registration ends</p>
-                <p className="mt-4 font-semibold text-turquoise-100">Everything in All-Access, plus:</p>
-                <ul className="mt-3 space-y-2 text-sand-100/85">
-                  <li>• Clear Vision wellness reset box</li>
-                  <li>• Conference T-shirt</li>
-                  <li>• Premium wellness gifts, including custom oil and signature tea</li>
-                </ul>
-                <button onClick={handleRegisterClick}
-                  className="mt-7 inline-flex items-center justify-center gap-2 rounded-full border border-turquoise-200/70 px-6 py-4 font-semibold text-white hover:bg-white/10">
-                  Choose Premium <ArrowRight size={18} />
-                </button>
-                <p className="mt-3 text-xs leading-5 text-sand-100/70">
-                  On the registration form, select 2027 Summit Early Bird Registration.
-                </p>
-              </div>
-            </div>
-
-            <div className="mx-auto mt-5 flex max-w-4xl flex-col items-start gap-5 rounded-3xl border border-turquoise-200/45 bg-turquoise-100/10 p-7 text-left sm:flex-row sm:items-center sm:justify-between">
-              <div className="max-w-xl">
+              <div className="flex flex-col rounded-3xl border-2 border-turquoise-200/45 bg-turquoise-100/10 p-8 text-left shadow-xl">
                 <p className="text-sm font-bold uppercase tracking-[0.18em] text-turquoise-200">Military &amp; Family Registration</p>
-                <h3 className="mt-2 font-serif text-2xl text-white">Special registration for our military community</h3>
-                <p className="mt-3 leading-7 text-sand-100/85">Service members, veterans, military spouses and dependents are invited to attend both days with full Summit benefits, including the wellness reset box and Summit T-shirt.</p>
+                <h3 className="mt-3 font-serif text-4xl text-white">Special Rate</h3>
+                <p className="mt-4 font-semibold text-turquoise-100">Friday + Saturday · January 29–30</p>
+                <p className="mt-3 leading-7 text-sand-100/85">For service members, veterans, military spouses and dependents. Includes both days and full Summit benefits, including the wellness reset box and Summit T-shirt.</p>
+                <a href={MILITARY_REGISTRATION_URL}
+                  className="mt-7 inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-turquoise-100 px-6 py-4 text-center font-bold text-navy-900 transition hover:bg-white">
+                  View Special Rate &amp; Register <ArrowRight size={18} aria-hidden="true" />
+                </a>
+                <p className="mt-3 text-xs leading-5 text-sand-100/70">Use this separate registration form to see your special rate.</p>
               </div>
-              <a href={MILITARY_REGISTRATION_URL}
-                className="inline-flex min-h-[48px] shrink-0 items-center justify-center gap-2 rounded-full bg-turquoise-100 px-6 py-3.5 text-center font-bold text-navy-900 transition hover:bg-white">
-                View Special Rate &amp; Register <ArrowRight size={18} aria-hidden="true" />
-              </a>
             </div>
 
             <div className="mx-auto mt-12 max-w-4xl text-left">
               <h3 className="text-center font-serif text-3xl leading-tight text-white md:text-4xl">
-                What’s Included in Your All-Access Invitation
+                What’s Included in Both Days
               </h3>
               <p className="mx-auto mt-5 max-w-3xl text-center text-lg leading-8 text-sand-100/85">
                 The full two-day Clear Vision Leadership Wellness Summit is more than a seat at a conference. It’s an invitation to pause, feel seen, and discover practical ways to restore your capacity for life and leadership.
               </p>
               <p className="mt-10 text-center text-sm font-semibold uppercase tracking-[0.18em] text-gold-300">
-                Your $125 two-day experience includes:
+                Both registration options include:
               </p>
               <div className="mt-5 grid gap-4 md:grid-cols-2">
                 {[
@@ -1557,10 +1530,10 @@ const HomePage: React.FC = () => {
             </div>
 
             <button
-              onClick={handleRegisterClick}
+              onClick={() => { window.location.href = REGISTRATION_URL; }}
               className="mt-12 inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-9 py-4 text-base font-bold text-navy-900 shadow-xl transition hover:-translate-y-0.5 hover:bg-gold-300"
             >
-              Reserve Your $125 All-Access Pass
+              Register for Both Days · $125
               <ArrowRight size={20} />
             </button>
 
@@ -1604,10 +1577,8 @@ const HomePage: React.FC = () => {
                 answer: <><p>Friday, January 29 and Saturday, January 30, 2027, at The Island Resort at Fort Walton Beach, 1500 Miracle Strip Parkway SE, Fort Walton Beach, Florida (Okaloosa Island).</p></> },
               { question: "Who can attend? Do I need a leadership title?",
                 answer: <p>Men and women from all walks of life are welcome. You do not need a leadership title to attend.</p> },
-              { question: "Does the $125 All-Access pass cover both days?",
-                answer: <><p>Yes. The $125 per-person Two-Day Summit Pass includes Friday's Soulful Night with live music, spoken word and hot food stations, Saturday's hot breakfast and catered lunch, Summit sessions, wellness modalities and interactive reset experiences. The wellness reset box, Summit T-shirt and premium wellness gifts are not included.</p><a className="mt-3 inline-block font-semibold text-turquoise-700 underline underline-offset-4" href={REGISTRATION_URL}>Register for All-Access (select Two-Day Summit Pass)</a></> },
-              { question: "What is included in the Premium Summit Experience?",
-                answer: <><p>The $249 early-bird Premium experience includes everything in All-Access, plus the wellness reset box, Summit T-shirt and premium wellness gifts. The regular Premium rate is $299 after early-bird registration ends.</p><a href={REGISTRATION_URL} className="mt-3 inline-block font-semibold text-turquoise-700 underline underline-offset-4">Choose Premium (select Summit Early Bird Registration)</a></> },
+              { question: "Does the $125 general registration cover both days?",
+                answer: <><p>Yes. The $125 per-person Two-Day Summit Pass includes Friday's Soulful Night with live music, spoken word and hot food stations, Saturday's hot breakfast and catered lunch, Summit sessions, wellness modalities and interactive reset experiences. The wellness reset box, Summit T-shirt and premium wellness gifts are not included.</p><a className="mt-3 inline-block font-semibold text-turquoise-700 underline underline-offset-4" href={REGISTRATION_URL}>Register for the $125 Two-Day Summit Pass</a></> },
               { question: "Is there a special military and family registration?",
                 answer: <><p>Yes. Service members, veterans, military spouses and dependents can access a special rate for both days with full registration benefits. Use the dedicated military and family registration page to see the rate and register.</p><a className="mt-3 inline-block font-semibold text-turquoise-700 underline underline-offset-4" href={MILITARY_REGISTRATION_URL}>View Military &amp; Family Special Registration</a></> },
               { question: "How do I book a hotel room?",
@@ -1790,7 +1761,7 @@ const HomePage: React.FC = () => {
                 onClick={handleRegisterClick}
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-9 py-4 font-bold text-navy-900 shadow-xl transition hover:-translate-y-0.5 hover:bg-gold-300"
               >
-                View Ticket Options
+                Choose Registration
                 <ArrowRight size={20} />
               </button>
 
@@ -1896,7 +1867,7 @@ const HomePage: React.FC = () => {
                     onClick={handleRegisterClick}
                     className="block w-full text-sm font-semibold text-gold-300 transition hover:text-gold-200"
                   >
-                    Register Now
+                    Choose Registration
                   </button>
                 </div>
               </div>
