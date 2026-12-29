@@ -703,7 +703,7 @@ const HomePage: React.FC = () => {
 
               <div className="mt-9 flex flex-col justify-center gap-4 sm:flex-row">
                 <button
-                  onClick={handleRegisterClick}
+                  onClick={() => { window.location.href = MILITARY_REGISTRATION_URL; }}
                   className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-gold-400 px-6 py-4 text-center text-sm font-bold leading-5 text-navy-900 shadow-lg transition hover:bg-gold-300 sm:w-auto sm:px-7 sm:text-base"
                 >
                   I'm Military-Connected — Reserve My Place
@@ -1611,7 +1611,7 @@ const HomePage: React.FC = () => {
               { question: "Is there a special military and family registration?",
                 answer: <><p>Yes. Service members, veterans, military spouses and dependents can access a special rate for both days with full registration benefits. Use the dedicated military and family registration page to see the rate and register.</p><a className="mt-3 inline-block font-semibold text-turquoise-700 underline underline-offset-4" href={MILITARY_REGISTRATION_URL}>View Military &amp; Family Special Registration</a></> },
               { question: "How do I book a hotel room?",
-                answer: <><p>Summit tickets and hotel rooms are reserved separately. If you plan to stay at The Island Resort, use our dedicated booking link or call hotel reservations at <a href="tel:+18008748962" className="font-semibold underline underline-offset-4">800-874-8962</a> and mention group code <strong>2701CLEARV</strong>. Room rates and availability are shown by the hotel.</p><a className="mt-3 inline-block font-semibold text-turquoise-700 underline underline-offset-4" href={HOTEL_BOOKING_URL} target="_blank" rel="noopener noreferrer">Book Your Hotel Room</a></> },
+                answer: <><p>Summit tickets and hotel rooms are reserved separately. If you plan to stay at The Island Resort, use our dedicated booking link or call hotel reservations at <a href="tel:+18008748962" className="font-semibold underline underline-offset-4">800-874-8962</a> and mention group code <strong>2701CLEARV</strong>. Room rates and availability are shown by the hotel.</p><p className="mt-3">The hotel’s Clear Vision offer currently lists January 29–31, 2027, daily breakfast for up to two guests, waived daily resort and parking fees, a card guarantee with no deposit, and a 48-hour cancellation policy. Confirm the final terms when booking.</p><a className="mt-3 inline-block font-semibold text-turquoise-700 underline underline-offset-4" href={HOTEL_BOOKING_URL} target="_blank" rel="noopener noreferrer">Book Your Hotel Room</a></> },
               { question: "Do I have to stay at the hotel to attend?",
                 answer: <p>No. Local attendees and guests staying elsewhere can attend the Summit with their registration.</p> },
               { question: "What should I expect during the weekend?",
