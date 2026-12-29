@@ -42,6 +42,8 @@ const REGISTRATION_URL =
   "https://clearvisionleader.com/2027-summit-registration/";
 const HOTEL_BOOKING_URL =
   "https://bookings.theislandfl.com/offer/2701CLEARV";
+const MILITARY_REGISTRATION_URL =
+  "https://clearvisionleader.com/2027-summit-military-family-registration/";
 
 const EVENT = {
   year: 2027,
@@ -382,6 +384,17 @@ const HomePage: React.FC = () => {
                   <span>Premium experience with gifts from $249</span>
                 </div>
 
+                <div className="mt-5 flex flex-wrap gap-3">
+                  <a href={HOTEL_BOOKING_URL} target="_blank" rel="noopener noreferrer"
+                    className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-gold-300/70 px-5 py-2.5 text-sm font-semibold text-gold-300 transition hover:bg-gold-300/10">
+                    <MapPin size={17} aria-hidden="true" /> Book Your Hotel Room
+                  </a>
+                  <a href="#faq"
+                    className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-turquoise-200/50 px-5 py-2.5 text-sm font-semibold text-turquoise-100 transition hover:bg-turquoise-200/10">
+                    Summit FAQs <ArrowRight size={16} aria-hidden="true" />
+                  </a>
+                </div>
+
                 <div className="mt-5 max-w-2xl rounded-2xl border border-turquoise-200/20 bg-navy-900/30 px-5 py-4 backdrop-blur-sm">
                   <p className="text-sm leading-6 text-turquoise-50/90 sm:text-base">
                     Featuring a dedicated Military Pavilion for service members,
@@ -395,6 +408,10 @@ const HomePage: React.FC = () => {
                     Explore the Military Pavilion
                     <ArrowRight size={16} />
                   </button>
+                  <a href={MILITARY_REGISTRATION_URL}
+                    className="mt-3 flex min-h-[44px] w-fit items-center gap-2 rounded-full bg-turquoise-100 px-5 py-2.5 text-sm font-bold text-navy-900 transition hover:bg-white">
+                    Military &amp; Family Special Registration <ArrowRight size={16} aria-hidden="true" />
+                  </a>
                 </div>
 
               </Reveal>
@@ -1470,6 +1487,9 @@ const HomePage: React.FC = () => {
                   className="mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-6 py-4 font-bold text-navy-900 hover:bg-gold-300">
                   Reserve My All-Access Pass <ArrowRight size={18} />
                 </button>
+                <p className="mt-3 text-xs leading-5 text-sand-100/70">
+                  On the registration form, select Two-Day Summit Pass (Jan. 29–30).
+                </p>
               </div>
               <div className="flex flex-col rounded-3xl border border-turquoise-200/30 bg-white/5 p-8 text-left">
                 <p className="text-sm font-bold uppercase tracking-[0.18em] text-turquoise-200">
@@ -1487,7 +1507,22 @@ const HomePage: React.FC = () => {
                   className="mt-7 inline-flex items-center justify-center gap-2 rounded-full border border-turquoise-200/70 px-6 py-4 font-semibold text-white hover:bg-white/10">
                   Choose Premium <ArrowRight size={18} />
                 </button>
+                <p className="mt-3 text-xs leading-5 text-sand-100/70">
+                  On the registration form, select 2027 Summit Early Bird Registration.
+                </p>
               </div>
+            </div>
+
+            <div className="mx-auto mt-5 flex max-w-4xl flex-col items-start gap-5 rounded-3xl border border-turquoise-200/45 bg-turquoise-100/10 p-7 text-left sm:flex-row sm:items-center sm:justify-between">
+              <div className="max-w-xl">
+                <p className="text-sm font-bold uppercase tracking-[0.18em] text-turquoise-200">Military &amp; Family Registration</p>
+                <h3 className="mt-2 font-serif text-2xl text-white">Special registration for our military community</h3>
+                <p className="mt-3 leading-7 text-sand-100/85">Service members, veterans, military spouses and dependents are invited to attend both days with full Summit benefits, including the wellness reset box and Summit T-shirt.</p>
+              </div>
+              <a href={MILITARY_REGISTRATION_URL}
+                className="inline-flex min-h-[48px] shrink-0 items-center justify-center gap-2 rounded-full bg-turquoise-100 px-6 py-3.5 text-center font-bold text-navy-900 transition hover:bg-white">
+                View Special Rate &amp; Register <ArrowRight size={18} aria-hidden="true" />
+              </a>
             </div>
 
             <div className="mx-auto mt-12 max-w-4xl text-left">
@@ -1536,8 +1571,10 @@ const HomePage: React.FC = () => {
             <div className="mx-auto mt-8 max-w-2xl rounded-2xl border border-turquoise-200/30 bg-white/5 px-6 py-7">
               <h3 className="font-serif text-2xl text-white">Plan your stay</h3>
               <p className="mt-2 leading-7 text-sand-100/80">
-                Staying at The Island Resort? Use the Summit hotel booking link to reserve your room.
+                Staying at The Island Resort? Hotel reservations are separate from Summit registration.
+                Use the Summit hotel booking link to reserve your room.
               </p>
+              <p className="mt-2 text-sm text-sand-100/80">Group code: <strong>2701CLEARV</strong> · Hotel reservations: <a className="underline underline-offset-4" href="tel:+18008748962">800-874-8962</a></p>
               <a
                 href={HOTEL_BOOKING_URL}
                 target="_blank"
@@ -1548,6 +1585,51 @@ const HomePage: React.FC = () => {
               </a>
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      {/* ==================== ATTENDEE FAQ ==================== */}
+      <section id="faq" className="scroll-mt-24 bg-sand-50 py-20 md:py-24" aria-labelledby="faq-heading">
+        <div className="mx-auto max-w-4xl px-6 lg:px-8">
+          <div className="text-center">
+            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-turquoise-700">Know Before You Go</p>
+            <h2 id="faq-heading" className="mt-4 font-serif text-4xl text-navy-900 md:text-5xl">Summit FAQs</h2>
+            <p className="mx-auto mt-4 max-w-2xl text-lg leading-7 text-gray-600">
+              Everything you need to plan your Summit experience.
+            </p>
+          </div>
+          <div className="mt-10 space-y-3">
+            {[
+              { question: "When and where is the Summit?",
+                answer: <><p>Friday, January 29 and Saturday, January 30, 2027, at The Island Resort at Fort Walton Beach, 1500 Miracle Strip Parkway SE, Fort Walton Beach, Florida (Okaloosa Island).</p></> },
+              { question: "Who can attend? Do I need a leadership title?",
+                answer: <p>Men and women from all walks of life are welcome. You do not need a leadership title to attend.</p> },
+              { question: "Does the $125 All-Access pass cover both days?",
+                answer: <><p>Yes. The $125 per-person Two-Day Summit Pass includes Friday's Soulful Night with live music, spoken word and hot food stations, Saturday's hot breakfast and catered lunch, Summit sessions, wellness modalities and interactive reset experiences. The wellness reset box, Summit T-shirt and premium wellness gifts are not included.</p><a className="mt-3 inline-block font-semibold text-turquoise-700 underline underline-offset-4" href={REGISTRATION_URL}>Register for All-Access (select Two-Day Summit Pass)</a></> },
+              { question: "What is included in the Premium Summit Experience?",
+                answer: <><p>The $249 early-bird Premium experience includes everything in All-Access, plus the wellness reset box, Summit T-shirt and premium wellness gifts. The regular Premium rate is $299 after early-bird registration ends.</p><a href={REGISTRATION_URL} className="mt-3 inline-block font-semibold text-turquoise-700 underline underline-offset-4">Choose Premium (select Summit Early Bird Registration)</a></> },
+              { question: "Is there a special military and family registration?",
+                answer: <><p>Yes. Service members, veterans, military spouses and dependents can access a special rate for both days with full registration benefits. Use the dedicated military and family registration page to see the rate and register.</p><a className="mt-3 inline-block font-semibold text-turquoise-700 underline underline-offset-4" href={MILITARY_REGISTRATION_URL}>View Military &amp; Family Special Registration</a></> },
+              { question: "How do I book a hotel room?",
+                answer: <><p>Summit tickets and hotel rooms are reserved separately. If you plan to stay at The Island Resort, use our dedicated booking link or call hotel reservations at <a href="tel:+18008748962" className="font-semibold underline underline-offset-4">800-874-8962</a> and mention group code <strong>2701CLEARV</strong>. Room rates and availability are shown by the hotel.</p><a className="mt-3 inline-block font-semibold text-turquoise-700 underline underline-offset-4" href={HOTEL_BOOKING_URL} target="_blank" rel="noopener noreferrer">Book Your Hotel Room</a></> },
+              { question: "Do I have to stay at the hotel to attend?",
+                answer: <p>No. Local attendees and guests staying elsewhere can attend the Summit with their registration.</p> },
+              { question: "What should I expect during the weekend?",
+                answer: <p>Friday features check-in, connection and Soulful Night. Saturday features leadership and wellness conversations, movement, reflection, creative experiences and community pavilions. See <a className="font-semibold text-turquoise-700 underline underline-offset-4" href="#experience">The Experience</a> for the program overview.</p> },
+              { question: "Can I bring someone with me?",
+                answer: <p>Absolutely. Registration is per person. Choose the appropriate ticket option and number of tickets for everyone attending.</p> },
+              { question: "Who can I contact with other questions?",
+                answer: <p>Email <a href="mailto:ClearvisionConference@gmail.com" className="break-all font-semibold text-turquoise-700 underline underline-offset-4">ClearvisionConference@gmail.com</a> or call <a href="tel:+18504993261" className="font-semibold text-turquoise-700 underline underline-offset-4">(850) 499-3261</a>.</p> },
+            ].map(({question, answer}) => (
+              <details key={question} className="group rounded-2xl border border-sand-200 bg-white px-5 py-4 shadow-sm sm:px-6">
+                <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 font-semibold text-navy-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-turquoise-700 [&::-webkit-details-marker]:hidden">
+                  {question}
+                  <span aria-hidden="true" className="shrink-0 text-xl text-turquoise-700 group-open:rotate-45">+</span>
+                </summary>
+                <div className="pb-2 pt-3 leading-7 text-gray-700">{answer}</div>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -1807,6 +1889,9 @@ const HomePage: React.FC = () => {
                     The Story
                   </button>
 
+                  <a href="#faq" className="block w-full text-sm text-sand-100/70 transition hover:text-turquoise-200">Summit FAQs</a>
+                  <a href={HOTEL_BOOKING_URL} target="_blank" rel="noopener noreferrer" className="block w-full text-sm text-sand-100/70 transition hover:text-turquoise-200">Book Your Hotel Room</a>
+                  <a href={MILITARY_REGISTRATION_URL} className="block w-full text-sm text-sand-100/70 transition hover:text-turquoise-200">Military &amp; Family Registration</a>
                   <button
                     onClick={handleRegisterClick}
                     className="block w-full text-sm font-semibold text-gold-300 transition hover:text-gold-200"
