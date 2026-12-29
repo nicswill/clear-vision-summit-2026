@@ -703,7 +703,7 @@ const HomePage: React.FC = () => {
 
               <div className="mt-9 flex flex-col justify-center gap-4 sm:flex-row">
                 <button
-                  onClick={handleRegisterClick}
+                  onClick={() => { window.location.href = MILITARY_REGISTRATION_URL; }}
                   className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-gold-400 px-6 py-4 text-center text-sm font-bold leading-5 text-navy-900 shadow-lg transition hover:bg-gold-300 sm:w-auto sm:px-7 sm:text-base"
                 >
                   I'm Military-Connected — Reserve My Place
